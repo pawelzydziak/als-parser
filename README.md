@@ -1,5 +1,5 @@
 ﻿### Simple Parser for [Ableton Live](https://www.ableton.com/) Set projects
-This parses BPM, Scale and Tracks list within Ableton Set file. 
+This parses BPM, Scale and Tracks list from Ableton Set file or files. 
 
 ## Usage
 ```
