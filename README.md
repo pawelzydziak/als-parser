@@ -5,12 +5,14 @@ This parses BPM, Scale and Tracks list within Ableton Set file.
 ```
 ./AlsParser path/to/file.als another/path/to/file.als /path/to/dir/with/projects/
 ```
+or edit this in Rider:
+![ridersettings.png](docs/ridersettings.png)
 
 ## Screenshots
 Source and output for single file:
-![screen.png](docs/screen.png)
+![ablesource.png](docs/ablesource.png)
 Output:
-![img_1.png](docs/img_1.png)
+![singleout.png](docs/singleout.png)
 
 Output for folder with projects:
-![img.png](docs/img.png)
+![folder.png](docs/folder.png)
